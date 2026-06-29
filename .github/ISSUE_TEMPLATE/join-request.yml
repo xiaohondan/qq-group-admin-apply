@@ -1,0 +1,38 @@
+name: 入群申请
+description: 申请加入 QQ 群
+title: "入群申请: "
+labels:
+  - "pending-review"
+body:
+  - type: input
+    id: qq
+    attributes:
+      label: QQ 号
+      description: 请填写您的 QQ 号码
+      placeholder: "例如 123456789"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 申请理由
+      description: 请简要说明您想加入本群的原因
+      placeholder: "至少 10 个字符"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 入群来源 / 邀请人
+      description: 您是如何了解到这个群的？
+      placeholder: "例如 朋友推荐 / 论坛"
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: 群规确认
+      description: 请确认您已阅读并同意群规
+      options:
+        - label: 我已阅读并同意群规
+          required: true

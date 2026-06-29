@@ -1,0 +1,44 @@
+{
+  "qq": {
+    "pattern": "^\\d+$",
+    "minLength": 5,
+    "maxLength": 11
+  },
+  "reason": {
+    "minLength": 10,
+    "maxLength": 1000
+  },
+  "source": {
+    "minLength": 1,
+    "maxLength": 200
+  },
+  "bannedKeywords": [
+    "广告",
+    "推广",
+    "微信",
+    "二维码",
+    "兼职",
+    "招聘",
+    "加群",
+    "拉群",
+    "群发",
+    "机器人",
+    "代练",
+    "刷单",
+    "博彩",
+    "彩票",
+    "vpn",
+    "VPN",
+    "翻墙"
+  ],
+  "statusLabels": {
+    "pending": "pending-review",
+    "autoApproved": "auto-approved",
+    "manualReview": "manual-review",
+    "invalid": "invalid",
+    "rejected": "rejected",
+    "duplicate": "duplicate",
+    "approved": "approved",
+    "done": "done"
+  }
+}
